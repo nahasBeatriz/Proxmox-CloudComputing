@@ -1,9 +1,9 @@
-# xss-projeto
+# xss
 
 Demonstração prática de ataque **Stored XSS (Cross-Site Scripting Persistente)**
 em uma infraestrutura de containers Docker.
 
-Projeto desenvolvido para a disciplina de Computação em Nuvem — Bacharelado em Ciência da Computação — IFPR Câmpus Pinhais.
+Projeto desenvolvido para a disciplina de Computação em Nuvem — Bacharelado em Ciência da Computação — IFPR Campus Pinhais.
 
 ---
 
